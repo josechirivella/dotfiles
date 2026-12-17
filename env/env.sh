@@ -55,13 +55,6 @@ else
   echo 'No Node Version Manager has been installed'
 fi
 
-# Java
-install_java() {
-  if [ command java ] &>/dev/null; then
-    export JAVA_HOME="$(/usr/libexec/java_home -v 10)"
-  fi
-}
-
 # Virtual Environment
 export PROJECT_HOME=$HOME/MyTerminalConfig/
 
@@ -130,5 +123,3 @@ export COREPACK_ENABLE_AUTO_PIN=0
 if [ -d "$HOME/.opencode" ]; then
   add_to_path "$HOME/.opencode/bin"
 fi
-
-install_java
