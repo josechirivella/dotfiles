@@ -3,7 +3,6 @@ add_to_path "/opt/homebrew/bin"
 add_to_path "/opt/homebrew/sbin"
 add_to_path "/usr/local/sbin"
 add_to_path "/opt/homebrew/opt/postgresql@18/bin"
-add_to_path "/opt/homebrew/opt/openjdk/bin"
 export RUBY_YJIT_ENABLE=1
 export GOPATH="$HOME/repos/go"
 alias fixappstore="rm -r '$TMPDIR/../C/com.apple.appstore/'* && killall -9 appstoreagent"
@@ -46,6 +45,10 @@ esac
 # LM Studio
 if [ -d "$HOME/.lmstudio" ]; then
   add_to_path "$HOME/.lmstudio/bin"
+fi
+
+if [ -d "$HOME/Library/Android"]; then
+  add_to_path $HOME/Library/Android/sdk
 fi
 
 # flutter
